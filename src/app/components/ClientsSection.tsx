@@ -6,6 +6,7 @@ import toysColonyLogo from '@/assets/73891f7e22291fe159354326aa56baef8c672910.pn
 import rajisKitchenLogo from '@/assets/be9116520b2ca48dc31a3c6f5c69dc14263f8cdf.png';
 
 const clients = [
+  { name: 'Truepose', logo: '/logo-full-dark.png' },
   { name: 'Amazing Adds', logo: amazingAddsLogo },
   { name: 'Sukham Handmade', logo: sukhamHandmadeLogo },
   { name: 'Toys Colony', logo: toysColonyLogo },
@@ -27,7 +28,7 @@ export function ClientsSection() {
             From startups to global names, each partnership inspires us to keep doing what we love.
           </p>
         </Reveal>
-        <ul aria-label="Clients" className="mt-12 md:mt-16 grid grid-cols-2 items-center gap-x-8 gap-y-12 md:grid-cols-4">
+        <ul aria-label="Clients" className="mt-12 md:mt-16 grid grid-cols-2 items-center gap-x-8 gap-y-12 sm:grid-cols-3 lg:grid-cols-5">
           {clients.map((client, i) => (
             <li key={client.name} className="flex justify-center">
               <Reveal delay={i * 0.08}>
